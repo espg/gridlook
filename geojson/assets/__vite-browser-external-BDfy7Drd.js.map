@@ -1,1 +1,1 @@
-{"version":3,"file":"__vite-browser-external-BDfy7Drd.js","names":["__commonJSMin","require___vite_browser_external"],"sources":["../../gj-build/__vite-browser-external"],"sourcesContent":["module.exports = {}"],"mappings":"A,oEAAA,EAAO,QAAU,CAAC,C"}
+{"version":3,"file":"__vite-browser-external-BDfy7Drd.js","names":["__commonJSMin","require___vite_browser_external"],"sources":["../../geojson/__vite-browser-external"],"sourcesContent":["module.exports = {}"],"mappings":"A,oEAAA,EAAO,QAAU,CAAC,C"}
